@@ -1,0 +1,6 @@
+{
+  "name": "Jardín de Números",
+  "description": "Casillas y patrones en calma. Aplicación educativa inclusiva para aprender distribuciones numéricas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

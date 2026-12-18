@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Jardín de Números</string>
+    <string name="app_subtitle">Casillas y patrones en calma</string>
+    <string name="action_start">Empezar</string>
+    <string name="action_calm_corner">Rincón de calma</string>
+    <string name="action_back">Volver</string>
+    <string name="action_audio_on">Voz activa</string>
+    <string name="action_audio_off">Silencio</string>
+    <string name="action_listen">Escuchar</string>
+    <string name="action_hint">Ver pista</string>
+    <string name="action_next">Siguiente reto</string>
+    <string name="action_finish_garden">Ver mi jardín</string>
+    <string name="action_play_again">Volver a jugar</string>
+    <string name="action_choose_level">Elegir otro nivel</string>
+    <string name="action_home">Inicio</string>
+    <string name="action_continue_calm">Seguir cuando estés listo</string>
+</resources>
